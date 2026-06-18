@@ -1,0 +1,2 @@
+models/model_isolation_forest.pkl filter=lfs diff=lfs merge=lfs -text
+models_new/model_isolation_forest.pkl filter=lfs diff=lfs merge=lfs -text

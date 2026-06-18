@@ -1,0 +1,72 @@
+{
+  "isolation_forest": {
+    "model_type": "unsupervised",
+    "percentile": 10.0,
+    "direction": "lower",
+    "use_percentile": true,
+    "mean": 0.0703483670712787,
+    "std": 0.05730378667624141,
+    "quantiles": {
+      "10%": -0.010175598319117714,
+      "20%": 0.025714251006171893,
+      "50%": 0.09937937386770629,
+      "90%": 0.10580738867986716
+    }
+  },
+  "oneclass_svm": {
+    "model_type": "unsupervised",
+    "percentile": 10.0,
+    "direction": "lower",
+    "use_percentile": true,
+    "mean": 127.16805558710574,
+    "std": 248.27417309574233,
+    "quantiles": {
+      "10%": -110.07355290430304,
+      "20%": -15.864325522247327,
+      "50%": 142.4171105067128,
+      "90%": 388.6857871182617
+    }
+  },
+  "xgboost": {
+    "model_type": "supervised",
+    "threshold": 0.20909754931926727,
+    "direction": "higher",
+    "use_percentile": false,
+    "mean": 0.13210229575634003,
+    "std": 0.2053336203098297,
+    "quantiles": {
+      "10%": 0.06318370997905731,
+      "20%": 0.06318533420562744,
+      "50%": 0.06320061534643173,
+      "90%": 0.20909754931926727
+    }
+  },
+  "random_forest": {
+    "model_type": "supervised",
+    "threshold": 0.31038058085898895,
+    "direction": "higher",
+    "use_percentile": false,
+    "mean": 0.09997107466669732,
+    "std": 0.299738823238681,
+    "quantiles": {
+      "10%": 0.0,
+      "20%": 0.0,
+      "50%": 0.0,
+      "90%": 0.31038058085898895
+    }
+  },
+  "lightgbm": {
+    "model_type": "supervised",
+    "threshold": 0.08262806299734042,
+    "direction": "higher",
+    "use_percentile": false,
+    "mean": 0.09998740810604867,
+    "std": 0.29986887854260247,
+    "quantiles": {
+      "10%": 1.7133376423655403e-05,
+      "20%": 1.7133376423655403e-05,
+      "50%": 1.7731971610174e-05,
+      "90%": 0.08262806299734042
+    }
+  }
+}

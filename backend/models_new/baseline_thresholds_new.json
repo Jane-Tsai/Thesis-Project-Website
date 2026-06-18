@@ -1,0 +1,67 @@
+{
+  "isolation_forest": {
+    "model_type": "unsupervised",
+    "direction": "lower",
+    "anomaly_percentile": 10.0,
+    "anomaly_threshold": -0.020363624061330507,
+    "alert_levels": {
+      "high": -0.056831489039194584,
+      "medium": -0.044002049917907286,
+      "low": -0.020363624061330507
+    },
+    "mean": 0.0408190425401824,
+    "std": 0.048908325478236946
+  },
+  "oneclass_svm": {
+    "model_type": "unsupervised",
+    "direction": "lower",
+    "anomaly_percentile": 10.0,
+    "anomaly_threshold": -179.22002597564642,
+    "alert_levels": {
+      "high": -436.812815551193,
+      "medium": -261.13696290983864,
+      "low": -179.22002597564642
+    },
+    "mean": 1.2461735566218934,
+    "std": 290.4753086857101
+  },
+  "xgboost": {
+    "model_type": "supervised",
+    "direction": "higher",
+    "anomaly_percentile": 90.0,
+    "anomaly_threshold": 0.5069844722747803,
+    "alert_levels": {
+      "high": 0.8,
+      "medium": 0.6,
+      "low": 0.5069844722747803
+    },
+    "mean": 0.11399044841527939,
+    "std": 0.26983585953712463
+  },
+  "random_forest": {
+    "model_type": "supervised",
+    "direction": "higher",
+    "anomaly_percentile": 90.0,
+    "anomaly_threshold": 0.48233739700629713,
+    "alert_levels": {
+      "high": 0.8,
+      "medium": 0.6,
+      "low": 0.48233739700629713
+    },
+    "mean": 0.09998358359226668,
+    "std": 0.2977622084549438
+  },
+  "lightgbm": {
+    "model_type": "supervised",
+    "direction": "higher",
+    "anomaly_percentile": 90.0,
+    "anomaly_threshold": 0.23321474390551494,
+    "alert_levels": {
+      "high": 0.8,
+      "medium": 0.6,
+      "low": 0.23321474390551494
+    },
+    "mean": 0.10008098090169257,
+    "std": 0.29976541150382857
+  }
+}
